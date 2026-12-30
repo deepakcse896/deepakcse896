@@ -1,78 +1,54 @@
-# `> DEEPAK CSE`
+ <div align="center">
 
-\<h3 align="center">
-&#x20; Java Backend Developer | CSE Student
-\</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:38BDF8&height=200&section=header&text=DEEPAK&fontSize=65&fontColor=FFFFFF&animation=twinkling&desc=JAVA%20%2B%20ARTIFICIAL%20INTELLIGENCE&descAlignY=65&descSize=18" width="100%" />
 
-\<p align="center">
-&#x20; \<samp>Building software. Understanding systems. Solving problems.\</samp>
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Engineering;Artificial+Intelligence+Integration;Building+Intelligent+Applications" />
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+Java+%26+Backend+Development;Exploring+Software+Engineering;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Learning+Java+%26+Backend+Development;Exploring+Software+Engineering;Turning+Ideas+Into+Code)" alt="Typing introduction" />
-\</p>
+</div>
 
----
+## 👨‍💻 ABOUT ME
 
-### `$ whoami`
+I'm Deepak, a Computer Science Engineering student passionate about Java Backend Development and Artificial Intelligence.
 
-- 🎓 Computer Science Engineering Student
-- ☕ Focused on Java and Object-Oriented Programming
-- 💻 Interested in Backend Engineering and Software Architecture
-- 🔐 Exploring APIs, databases and security
-- 🚀 Building practical projects to improve my engineering skills
+- ☕ Learning Java and OOP.
+- 🤖 Exploring AI integration and LLM applications.
+- 🌐 Comfortable with HTML.
+- 🧠 Interested in connecting Java applications with AI services.
 
-### `$ tech-stack`
+## ⚡ MY TECHNICAL JOURNEY
 
-**Languages**
+| Core Java | Backend Developer |
+|---|---|
+| Core Java | JDBC |
+| OOP & DSA | Core |
+| SQL   | AI APIs |
+| Spring Boot | RAG |
+| REST APIs | Spring AI |
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html](https://skillicons.dev/icons?i=java,python,js,html)" />
-\</p>
+## 🌐 CONNECT
 
-**Tools & Technologies**
+<div align="center"  
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,mysql](https://skillicons.dev/icons?i=git,github,vscode,idea,mysql)" />
-\</p>
+<a href="https://github.com/deepakcse896"  >
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
+</a> 
+&nbsp; | &nbsp;
+<a href="https://www.linkedin.com/in/deepakcse896" >
+  <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
+</a> 
+&nbsp; | &nbsp;
+<a href="https://www.instagram.com/i_m_deepak___7">
+  <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram"/>
+</a>
+&nbsp; | &nbsp;
+<a href="mailto:deepaksaravanan0809@gmail.com">
+  <img src="https://img.icons8.com/color/48/gmail-new.png" height="40" alt="Gmail"/>
+</a>
+&nbsp; | &nbsp;
+<a href="https://deepak896.neocities.org/">
+  <img src="https://img.icons8.com/fluency/48/domain.png" height="40" alt="Portfolio"/>
+</a>
 
-### `$ currently_learning`
+</div>
 
-```text
-01. Java Fundamentals
-02. Object-Oriented Programming
-03. Data Structures & Algorithms
-04. SQL & Database Management
-05. JDBC
-06. Spring & Spring Boot
-```
-
-### `$ featured_projects`
-
-| Project                                                                          | Description                 | Language   |
-| -------------------------------------------------------------------------------- | --------------------------- | ---------- |
-| [Bus Reservation System](https://github.com/deepakcse896/BusReservationSystem)   | Reservation system          | Java       |
-| [Compiler Design Project](https://github.com/deepakcse896/compilerdesignproject) | Compiler design exploration | JavaScript |
-| [AIDSO](https://github.com/deepakcse896/AIDSO)                                   | AI-related project          | Python     |
-| [Hackathon Project](https://github.com/deepakcse896/HACKATHON-PROJECT)           | Learning platform project   | HTML       |
-
-### `$ github-stats`
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=deepakcse896&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=deepakcse896\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=deepakcse896&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=deepakcse896\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="95%" src="[https://streak-stats.demolab.com?user=deepakcse896&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=deepakcse896\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
-\</p>
-
-### `$ connect`
-
-\<p align="center">   \<a href="[https://github.com/deepakcse896](https://github.com/deepakcse896)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/deepakcse896](https://www.linkedin.com/in/deepakcse896)">LinkedIn\</a> •   \<a href="[https://deepak896.neocities.org/portfolio/](https://deepak896.neocities.org/portfolio/)">Portfolio\</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<samp>/\* Consistency builds engineers. \*/\</samp>
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:020617&height=100&section=footer" width="100%" />
