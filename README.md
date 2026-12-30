@@ -1,145 +1,78 @@
-&#x20;\<div align="center">
+# `> DEEPAK CSE`
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:38BDF8&height=220&section=header&text=DEEPAK&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=JAVA%20%7C%20AI%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:075985,100:38BDF8\&height=220\&section=header\&text=DEEPAK\&fontSize=65\&fontColor=FFFFFF\&animation=twinkling\&fontAlignY=38\&desc=JAVA%20%7C%20AI%20%7C%20SOFTWARE%20ENGINEERING\&descAlignY=58\&descSize=17)" />
+\<h3 align="center">
+&#x20; Java Backend Developer | CSE Student
+\</h3>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+%2B+Artificial+Intelligence;Building+Intelligent+Backend+Systems;Exploring+LLMs+%26+AI+Integration;Turning+Ideas+Into+Intelligent+Software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=19\&duration=2500\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Java+%2B+Artificial+Intelligence;Building+Intelligent+Backend+Systems;Exploring+LLMs+%26+AI+Integration;Turning+Ideas+Into+Intelligent+Software)" />
+\<p align="center">
+&#x20; \<samp>Building software. Understanding systems. Solving problems.\</samp>
+\</p>
 
-\<br/>
-
-\<a href="[https://github.com/deepakcse896](https://github.com/deepakcse896)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20MY%20UNIVERSE-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/EXPLORE%20MY%20UNIVERSE-0D1117?style=for-the-badge\&logo=github\&logoColor=38BDF8)" />
-\</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-## ◈ THE DEVELOPER BEHIND THE CODE
-
-\</div>
-
-Hi, I'm **Deepak**, a Computer Science Engineering student interested in building intelligent software systems.
-
-I am focusing on the intersection of **Java Backend Engineering and Artificial Intelligence**.
-
-- ☕ Exploring Java and Object-Oriented Programming.
-- 🤖 Interested in AI integration, LLMs and intelligent applications.
-- 🌐 Comfortable with HTML and frontend fundamentals.
-- 🧠 Interested in software architecture, APIs and databases.
-- 🚀 Learning by building real-world projects.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+Java+%26+Backend+Development;Exploring+Software+Engineering;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Learning+Java+%26+Backend+Development;Exploring+Software+Engineering;Turning+Ideas+Into+Code)" alt="Typing introduction" />
+\</p>
 
 ---
 
-\<div align="center">
+### `$ whoami`
 
-## ◈ MY ENGINEERING DIRECTION
+- 🎓 Computer Science Engineering Student
+- ☕ Focused on Java and Object-Oriented Programming
+- 💻 Interested in Backend Engineering and Software Architecture
+- 🔐 Exploring APIs, databases and security
+- 🚀 Building practical projects to improve my engineering skills
 
-\</div>
+### `$ tech-stack`
 
-\<table>
-\<tr>
-\<td width="50%" align="center">
+**Languages**
 
-### ☕ JAVA ENGINEERING
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html](https://skillicons.dev/icons?i=java,python,js,html)" />
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=java,spring,mysql](https://skillicons.dev/icons?i=java,spring,mysql)" />
+**Tools & Technologies**
 
-Backend Development
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,mysql](https://skillicons.dev/icons?i=git,github,vscode,idea,mysql)" />
+\</p>
 
-OOP • DSA • JDBC • Spring Boot
-
-\</td>
-\<td width="50%" align="center">
-
-### 🤖 ARTIFICIAL INTELLIGENCE
-
-\<img src="[https://skillicons.dev/icons?i=python,tensorflow](https://skillicons.dev/icons?i=python,tensorflow)" />
-
-AI-powered Applications
-
-LLMs • AI APIs • RAG • AI Integration
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<div align="center">
-
-## ◈ MY LEARNING JOURNEY
-
-\</div>
+### `$ currently_learning`
 
 ```text
-[01] CORE JAVA & OOP
-       |
-[02] DATA STRUCTURES & ALGORITHMS
-       |
-[03] SQL & DATABASE ENGINEERING
-       |
-[04] JDBC & BACKEND FUNDAMENTALS
-       |
-[05] SPRING & SPRING BOOT
-       |
-[06] REST API DEVELOPMENT
-       |
-[07] AI INTEGRATION WITH JAVA
-       |
-[08] LLMs • RAG • SPRING AI
-       |
-[09] DOCKER • CLOUD • DEPLOYMENT
-       |
-[10] INTELLIGENT SOFTWARE SYSTEMS
+01. Java Fundamentals
+02. Object-Oriented Programming
+03. Data Structures & Algorithms
+04. SQL & Database Management
+05. JDBC
+06. Spring & Spring Boot
 ```
 
----
+### `$ featured_projects`
 
-\<div align="center">
+| Project                                                                          | Description                 | Language   |
+| -------------------------------------------------------------------------------- | --------------------------- | ---------- |
+| [Bus Reservation System](https://github.com/deepakcse896/BusReservationSystem)   | Reservation system          | Java       |
+| [Compiler Design Project](https://github.com/deepakcse896/compilerdesignproject) | Compiler design exploration | JavaScript |
+| [AIDSO](https://github.com/deepakcse896/AIDSO)                                   | AI-related project          | Python     |
+| [Hackathon Project](https://github.com/deepakcse896/HACKATHON-PROJECT)           | Learning platform project   | HTML       |
 
-## ◈ TECHNOLOGY UNIVERSE
+### `$ github-stats`
 
-**Frontend**
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=deepakcse896&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=deepakcse896\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=deepakcse896&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=deepakcse896\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\<p align="center">
+&#x20; \<img width="95%" src="[https://streak-stats.demolab.com?user=deepakcse896&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=deepakcse896\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
+\</p>
 
-**Backend & Programming**
+### `$ connect`
 
-\<img src="[https://skillicons.dev/icons?i=java,spring,python](https://skillicons.dev/icons?i=java,spring,python)" />
-
-**Database & Tools**
-
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,docker,idea,vscode](https://skillicons.dev/icons?i=mysql,git,github,docker,idea,vscode)" />
-
-\</div>
-
----
-
-\<div align="center">
-
-## ◈ SELECTED PROJECTS
-
-\<a href="[https://github.com/deepakcse896/BusReservationSystem](https://github.com/deepakcse896/BusReservationSystem)">Bus Reservation System\</a> •
-\<a href="[https://github.com/deepakcse896/HACKATHON-PROJECT](https://github.com/deepakcse896/HACKATHON-PROJECT)">Hackathon Project\</a> •
-\<a href="[https://github.com/deepakcse896/AIDSO](https://github.com/deepakcse896/AIDSO)">AIDSO\</a> •
-\<a href="[https://github.com/deepakcse896/compilerdesignproject](https://github.com/deepakcse896/compilerdesignproject)">Compiler Design\</a>
-
-\</div>
+\<p align="center">   \<a href="[https://github.com/deepakcse896](https://github.com/deepakcse896)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/deepakcse896](https://www.linkedin.com/in/deepakcse896)">LinkedIn\</a> •   \<a href="[https://deepak896.neocities.org/portfolio/](https://deepak896.neocities.org/portfolio/)">Portfolio\</a> \</p>
 
 ---
 
-\<div align="center">
-
-## ◈ CONNECT TO MY NETWORK
-
-\<a href="[https://github.com/deepakcse896](https://github.com/deepakcse896)"> \<img src="[https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/deepakcse896](https://www.linkedin.com/in/deepakcse896)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://www.instagram.com/i_m_deepak___7](https://www.instagram.com/i_m_deepak___7)"> \<img src="[https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a> \<a href="[https://deepak896.neocities.org/portfolio/](https://deepak896.neocities.org/portfolio/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-075985?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-075985?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:075985,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:38BDF8,50:075985,100:020617\&height=120\&section=footer)" />
-
-\<sub>ENGINEERING THE FUTURE, ONE LINE OF CODE AT A TIME.\</sub>
-
-\</div>
+\<p align="center">
+&#x20; \<samp>/\* Consistency builds engineers. \*/\</samp>
+\</p>
